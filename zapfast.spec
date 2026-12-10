@@ -9,7 +9,7 @@
 %endif
 
 Name:           zapfast
-Version:        0.21.3
+Version:        0.22.0
 Release:        %autorelease
 Summary:        Fast native WhatsApp client
 License:        MIT
